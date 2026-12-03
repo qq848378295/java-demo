@@ -25,13 +25,16 @@ public class TaskAddByContinent {
                 "PH", "MM", "TH", "AM", "VN", "IN",
                 "HK", "JP", "MY",
                 "TR", "MN", "NP", "ID", "KZ", "YE", "PK", "IL", "LK", "AE", "LB", "JO", "GE","TW",
-                                           "KH", "TJ", "UZ"));
+                                           "KH", "TJ", "UZ","TW"));
         zhouCountryMap.put(ouzhou, List.of(
                 "GB", "PL", "FR", "ES", "EE", "GR", "SI", "BA", "UA",
                 "DE", "NL", "CZ",
-                "RO", "IT", "SE", "MC", "PT", "BY", "MD", "HR",
+                "RO", "IT", "SE", "MC",
+            "PT", "BY", "MD", "HR",
                 "RS"));
-        zhouCountryMap.put(feizhou, List.of("DZ", "CD", "MG", "EG", "LY", "KE", "NG", "AO", "TN"));
+        zhouCountryMap.put(feizhou, List.of(
+            "DZ", "CD", "MG", "EG", "LY", "KE", "NG",
+                                            "AO", "TN","CI"));
         zhouCountryMap.put(beimei, List.of("US", "DO", "TT", "CL"));
         zhouCountryMap.put(nanmei, List.of(
                 "CO",
@@ -41,7 +44,6 @@ public class TaskAddByContinent {
     }
 
     static void main() {
-
 
 //        亚洲：菲律宾(PH) 缅甸(MM) 泰国(TH) 亚美尼亚(AM) 越南(VN) 印度(IN) 香港(HK) 日本(JP) 马来西亚(MY) 土耳其(TR) 孟加拉国(BD) 蒙古(MN) 尼泊尔(NP) 印度尼西亚(ID) 哈萨克斯坦(KZ) 也门(YE) 巴基斯坦(PK) 以色列(IL) 斯里兰卡(LK) 阿联酋(AE) 黎巴嫩(LB) 约旦(JO) 格鲁吉亚(GE) 柬埔寨(KH) 塔吉克斯坦(TJ) 乌兹别克斯坦(UZ)
 //
@@ -71,8 +73,9 @@ public class TaskAddByContinent {
         String proxySession = AdminUtil.maxProxySession(taskList);
 
         List<String> zhouList = List.of(
-                yazhou, dayang,
-                ouzhou, feizhou,
+//                yazhou, dayang,
+                ouzhou,
+            feizhou,
                 nanmei, beimei,
                 ""
         );
@@ -116,7 +119,7 @@ public class TaskAddByContinent {
                     JSONObject json = AdminUtil.addTask(country, proxySession, resourceIdList);
                     log.info(country + "创建任务:" + json + "\t休眠30s");
                     //30s 提交一个国家的任务
-                    AdminUtil.sleep(30 * 1000);
+                    AdminUtil.sleep(180 * 1000);
                 } else {
                     log.info(country + "跳过创建任务 \t休眠0s");
                 }

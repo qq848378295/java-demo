@@ -118,7 +118,7 @@ public class TaskAddByContinentRedline {
                 continue;
             }
 
-            if (Set.of("MX").contains(country)) {
+            if (Set.of("LA").contains(country)) {
                 log.info("不支持的国家:{}", country);
                 continue;
             }

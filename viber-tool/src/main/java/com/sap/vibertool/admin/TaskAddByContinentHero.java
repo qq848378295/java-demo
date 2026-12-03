@@ -1,5 +1,6 @@
 package com.sap.vibertool.admin;
 
+import cn.hutool.core.util.RandomUtil;
 import cn.hutool.core.util.StrUtil;
 import com.alibaba.fastjson2.JSONObject;
 import com.sap.vibertool.admin.constant.ResourceConstant;
@@ -14,13 +15,11 @@ import java.util.*;
 @Slf4j
 public class TaskAddByContinentHero {
 
-
     static void main() {
-
 
         AdminUtil.checkAuthorization();
         List<TaskModel> taskList = AdminUtil.registerTaskList();
-//        // 创建任务
+        // // 创建任务
         String proxySession = AdminUtil.maxProxySession(taskList);
 
         Set<String> taskSet = new HashSet<>();
@@ -30,28 +29,31 @@ public class TaskAddByContinentHero {
             }
         });
         String x = "US\n" +
-                   "IL\n" +
-                   "DE\n" +
-                   "EG\n" +
-                   "MM\n" +
-                   "HK\n" +
-                   "PT\n" +
-                   "ES\n" +
-                   "BD\n" +
-                   "MN\n" +
-                   "MY\n" +
-                   "CO\n" +
-                   "BR\n" +
-                   "HK\n" +
-                   "PH\n" +
-                   "US\n" +
-                   "JP\n" +
-                   "CL\n" +
-                   "DE";
-//        Set<String> strings = new HashSet<>(Arrays.asList(x.split("\n")));
-        List<String> strings =new ArrayList<>();
+                "IL\n" +
+                "DE\n" +
+                "EG\n" +
+                "MM\n" +
+                "HK\n" +
+                "PT\n" +
+                "ES\n" +
+                "BD\n" +
+                "BA\n" +
+                "MN\n" +
+                "MY\n" +
+                "CO\n" +
+                "BR\n" +
+                "HK\n" +
+                "PH\n" +
+                "US\n" +
+                "JP\n" +
+                "GR\n" +
+                "PL\n" +
+                "CL\n" +
+                "DE";
+        // Set<String> strings = new HashSet<>(Arrays.asList(x.split("\n")));
+        List<String> strings = new ArrayList<>();
         for (String s : x.split("\n")) {
-            if(!strings.contains(s)){
+            if (!strings.contains(s)) {
                 strings.add(s);
             }
         }
@@ -82,19 +84,17 @@ public class TaskAddByContinentHero {
                 }
                 System.out.println(country + "匹配到黑名单" + resourceIdList + "\t" + blackList);
             }
-
             if (resourceIdList.isEmpty()) {
                 continue;
             }
-
             System.out.println(resourceIdList);
             JSONObject json = AdminUtil.addTask(country, proxySession, resourceIdList);
             addTask += resourceIdList.size();
             log.info(country + "创建任务:" + json + "\t休眠30s");
 
-            //30s 提交一个国家的任务
-//            AdminUtil.sleep((RandomUtil.randomInt(0, 120) + 120) * 1000);
-            AdminUtil.sleep((20 + 120) * 1000*0);
+            // 30s 提交一个国家的任务
+            // AdminUtil.sleep((RandomUtil.randomInt(0, 120) + 120) * 1000);
+            AdminUtil.sleep((20 + 120) * 1000 * 0);
         }
         log.info("最终创建任务:{}", addTask);
         System.exit(0);
