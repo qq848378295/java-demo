@@ -27,6 +27,9 @@ public class RedLineUtil {
             String country = json.getString("country");
             Integer onlineCount = json.getInteger("onlineCount");
             Integer availableCount = json.getInteger("availableCount");
+            if(availableCount==null){
+                availableCount=-1;
+            }
             String statusMessage = json.getString("statusMessage");
             String iso3 = dockingCode.split("-")[0].toUpperCase();
             String iso2 = Iso3Mapping.getMap().get(iso3.toUpperCase());

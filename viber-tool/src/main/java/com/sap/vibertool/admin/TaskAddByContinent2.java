@@ -64,7 +64,7 @@ public class TaskAddByContinent2 {
 
         List<String> strings = List.of(
                 (
-                        "TW\n"
+                        "IN\nDO\nUZ\nES\nUS\nPH\nKE\nBD\nVN\nRO\nLK\nNL\nCI\nAM\nSI\nMN\nLB\nDZ\nPL\nTR\nGB"
                 ).split("\n")
         );
         int addTask = 0;
@@ -74,14 +74,14 @@ public class TaskAddByContinent2 {
             }
             List<String> resourceIdListOrigin = new ArrayList<>();
 //            resourceIdListOrigin.add(ResourceConstant.HERO_SMS);
-//            resourceIdListOrigin.add(ResourceConstant.GRIZZLY_SMS);
+            resourceIdListOrigin.add(ResourceConstant.GRIZZLY_SMS);
 //            resourceIdListOrigin.add(ResourceConstant.LAO_MAO);
 //            resourceIdListOrigin.add(ResourceConstant.WORLDCODE);
 //            resourceIdListOrigin.add(ResourceConstant.REDLINE);
 //            resourceIdListOrigin.add(ResourceConstant.SMS_BOWER);
 //            resourceIdListOrigin.add(ResourceConstant.TIGER_SMS);
 //            resourceIdListOrigin.add(ResourceConstant.SECOND_NUMBER);
-            resourceIdListOrigin.add(ResourceConstant.REDLINE);
+//            resourceIdListOrigin.add(ResourceConstant.REDLINE);
 
             List<String> resourceIdList = new ArrayList<>();
 

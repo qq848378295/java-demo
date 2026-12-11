@@ -21,26 +21,26 @@ public class TaskRepeat {
 
 
 
-        Map<String, List<String>> zhouCountryMap = new HashMap<>();
-
-        zhouCountryMap.put(yazhou, List.of(
-                "PH", "MM", "TH", "AM", "VN", "IN",
-                "HK", "JP", "MY",
-                "TR", "BD", "MN", "NP", "ID", "KZ", "YE", "PK", "IL", "LK", "AE", "LB", "JO", "GE", "KH", "TJ", "UZ"));
-        zhouCountryMap.put(ouzhou, List.of(
-                "GB", "PL", "FR", "ES", "EE", "GR", "SI", "BA", "UA", "DE", "NL", "CZ",
-                "RO", "IT", "SE", "MC", "PT", "BY", "MD", "HR", "RS"));
-        zhouCountryMap.put(feizhou, List.of("DZ", "CD", "MG", "EG", "LY", "KE", "NG", "AO", "TN"));
-        zhouCountryMap.put(beimei, List.of("US", "DO", "TT"));
-        zhouCountryMap.put(nanmei, List.of(
+//        Map<String, List<String>> zhouCountryMap = new HashMap<>();
+//
+//        zhouCountryMap.put(yazhou, List.of(
+//                "PH", "MM", "TH", "AM", "VN", "IN",
+//                "HK", "JP", "MY",
+//                "TR", "BD", "MN", "NP", "ID", "KZ", "YE", "PK", "IL", "LK", "AE", "LB", "JO", "GE", "KH", "TJ", "UZ"));
+//        zhouCountryMap.put(ouzhou, List.of(
+//                "GB", "PL", "FR", "ES", "EE", "GR", "SI", "BA", "UA", "DE", "NL", "CZ",
+//                "RO", "IT", "SE", "MC", "PT", "BY", "MD", "HR", "RS"));
+//        zhouCountryMap.put(feizhou, List.of("DZ", "CD", "MG", "EG", "LY", "KE", "NG", "AO", "TN"));
+//        zhouCountryMap.put(beimei, List.of("US", "DO", "TT"));
+//        zhouCountryMap.put(nanmei, List.of(
 //                "CO",
-                "EC"));
-        zhouCountryMap.put(dayang, List.of("AU", "FJ"));
+//                "EC"));
+//        zhouCountryMap.put(dayang, List.of("AU", "FJ"));
 
         AdminUtil.checkAuthorization();
         List<TaskModel> taskList = AdminUtil.registerTaskList();
 //        // 创建任务
-        String proxySession = AdminUtil.maxProxySession(taskList);
+//        String proxySession = AdminUtil.maxProxySession(taskList);
 
 
         Set<String> taskSet = new HashSet<>();
@@ -54,7 +54,6 @@ public class TaskRepeat {
                 }
             }
         });
-
         System.exit(0);
     }
 }

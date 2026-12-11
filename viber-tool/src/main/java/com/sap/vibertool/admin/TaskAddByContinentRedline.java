@@ -112,6 +112,7 @@ public class TaskAddByContinentRedline {
             }
         }
         strings = RedLineUtil.getIsoCodeList();
+        System.out.println("有效国家:"+strings.size()); 
         int addTask = 0;
         for (String country : strings) {
             if (StrUtil.isBlank(country)) {

@@ -37,6 +37,7 @@ public class TaskAddByContinentHero {
                 "PT\n" +
                 "ES\n" +
                 "BD\n" +
+                "RO\n" +
                 "BA\n" +
                 "MN\n" +
                 "MY\n" +
@@ -45,8 +46,12 @@ public class TaskAddByContinentHero {
                 "HK\n" +
                 "PH\n" +
                 "US\n" +
+                "CA\n" +
                 "JP\n" +
                 "GR\n" +
+                "GB\n" +
+                "RO\n" +
+                "FR\n" +
                 "PL\n" +
                 "CL\n" +
                 "DE";

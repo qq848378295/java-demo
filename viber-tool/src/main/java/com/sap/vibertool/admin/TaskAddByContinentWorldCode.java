@@ -15,15 +15,12 @@ import java.util.*;
 @Slf4j
 public class TaskAddByContinentWorldCode {
 
-
     static void main() {
-
 
         AdminUtil.checkAuthorization();
         List<TaskModel> taskList = AdminUtil.registerTaskList();
-//        // 创建任务
+        // // 创建任务
         String proxySession = AdminUtil.maxProxySession(taskList);
-
 
         Set<String> taskSet = new HashSet<>();
         taskList.forEach(e -> {
@@ -32,50 +29,49 @@ public class TaskAddByContinentWorldCode {
             }
         });
 
-
         /**
-         ZA zaf
-         VN vnm
-         US USA
-         TH tha
-         PT prt
-         PH phi
-         MY mys
-         MM mmr
-         JP jpn
-         ID idn
-         HK hkg
-         GB eng
-         CO col
-         CD cod
-         CI civ
+         * ZA zaf
+         * VN vnm
+         * US USA
+         * TH tha
+         * PT prt
+         * PH phi
+         * MY mys
+         * MM mmr
+         * JP jpn
+         * ID idn
+         * HK hkg
+         * GB eng
+         * CO col
+         * CD cod
+         * CI civ
          */
         List<String> strings = new ArrayList<>();
 
-
         String x = "ZA\n" +
-                   "VN\n" +
-                   "US\n" +
-                   "TH\n" +
-                   "PT\n" +
-                   "PH\n" +
-                   "MY\n" +
-                   "MM\n" +
-                   "JP\n" +
-                   "ID\n" +
-                   "HK\n" +
-                   "GB\n" +
-                   "CO\n" +
-                   "CD\n" +
-                   "CI";
+                "VN\n" +
+                "US\n" +
+                "TH\n" +
+                "PT\n" +
+                "PH\n" +
+                "MY\n" +
+                "MM\n" +
+                "JP\n" +
+                "ID\n" +
+                "HK\n" +
+                "GB\n" +
+                "CO\n" +
+                "CD\n" +
+                "CI";
         for (String s : x.split("\n")) {
             if (!strings.contains(s)) {
                 strings.add(s);
             }
         }
 
-        //获取配置的国家列表
+        // 获取配置的国家列表
         strings = WorldCodeUtil.getIsoCodeList();
+        log.info("注册国家列表:{}", strings);
         int addTask = 0;
         for (String country : strings) {
             if (StrUtil.isBlank(country)) {
@@ -105,15 +101,15 @@ public class TaskAddByContinentWorldCode {
             }
 
             System.out.println(resourceIdList);
-            if (Set.of("ZW","RU","RW","KG", "CU").contains(country)) {
+            if (Set.of("BJ", "ZW", "RU", "RW", "KG", "CU", "PS").contains(country)) {
                 continue;
             }
             JSONObject json = AdminUtil.addTask(country, proxySession, resourceIdList);
             addTask += resourceIdList.size();
             log.info(country + "创建任务:" + json + "\t休眠30s");
 
-            //30s 提交一个国家的任务
-//            AdminUtil.sleep((RandomUtil.randomInt(0, 120) + 120) * 1000);
+            // 30s 提交一个国家的任务
+            // AdminUtil.sleep((RandomUtil.randomInt(0, 120) + 120) * 1000);
             AdminUtil.sleep((30) * 1000 * 0);
         }
         log.info("最终创建任务:{}", addTask);
