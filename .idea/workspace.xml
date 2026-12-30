@@ -1,0 +1,627 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2c1595c3-13af-4729-9f0f-3814a41a19ca" name="Changes" comment="properties &gt;  yml">
+      <change afterPath="$PROJECT_DIR$/rfc-demo/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/shedLock-demo/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/shedLock-demo/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/springbootskill/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/springbootskill/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/springbootskill/src/main/java/org/zxg/springbootskill/SpringbootskillApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/springbootskill/src/main/java/org/zxg/springbootskill/SpringbootskillApplication.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="255" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTTP Request" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Merge.Settings">
+    <option name="BRANCH" value="dev4" />
+  </component>
+  <component name="Git.Rebase.Settings">
+    <option name="NEW_BASE" value="dev" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="dev" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RESET_MODE" value="HARD" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;qq848378295&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/qq848378295/java-demo.git&quot;,
+    &quot;accountId&quot;: &quot;1708cbc9-68a8-4484-b654-7593279b2e8b&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="jar://D:/tools/apache-maven-3.8.6/repository/net/javacrumbs/shedlock/shedlock-core/7.2.0/shedlock-core-7.2.0.jar!/net/javacrumbs/shedlock/core/SimpleLock.class" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="HttpClientOnboardingState">{
+  &quot;isOnboardingCommentShown&quot;: true
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="localRepository" value="D:\tools\apache-maven-3.8.6\repository" />
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+        <option name="userSettingsFile" value="D:\tools\apache-maven-3.8.6\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="MavenRunner">
+    <option name="skipTests" value="true" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="38xvniSVtsNWSgtLYP2crBcoMYd" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Api.executor": "Run",
+    "Application.HutoolGzipPost.executor": "Run",
+    "Application.JdbcManualDemo.executor": "Run",
+    "Application.SapRfcCallDemo.executor": "Run",
+    "Application.SapRfcCallExampleZ_MM_MAT_POST.executor": "Run",
+    "Application.Test.executor": "Run",
+    "Application.org.zxg.simple.SapRfcCallDemo.executor": "Run",
+    "HTTP Request.a | GET request to example server.executor": "Run",
+    "JUnit.TestOcr.executor": "Run",
+    "JUnit.TestOcr.test.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "Maven.graalvm-demo [package].executor": "Run",
+    "Maven.graalvm-demo1 [org.apache.maven.plugins:maven-clean-plugin:3.4.1:clean].executor": "Run",
+    "Maven.graalvm-demo1 [org.graalvm.buildtools:native-maven-plugin:0.10.6:compile].executor": "Run",
+    "Maven.jdbc-stream [clean].executor": "Run",
+    "Maven.jdbc-stream [package].executor": "Run",
+    "Maven.ruoyi [clean].executor": "Run",
+    "Maven.ruoyi [package].executor": "Run",
+    "Maven.scan-ip [clean].executor": "Run",
+    "Maven.scan-ip [package].executor": "Run",
+    "Maven.scan-iso-ip [clean].executor": "Run",
+    "Maven.scan-iso-ip [package].executor": "Run",
+    "Maven.shedLock-demo [clean].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.go.formatter.settings.were.checked": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.AnnoGzipApplication.executor": "Debug",
+    "Spring Boot.DemoGApplication.executor": "Debug",
+    "Spring Boot.JdbcStreamApplication.executor": "Run",
+    "Spring Boot.RfcApiApplication (1).executor": "Debug",
+    "Spring Boot.RfcApiApplication.executor": "Debug",
+    "Spring Boot.RuoYiApplication.executor": "Debug",
+    "Spring Boot.ShedLockDemoApplication.executor": "Debug",
+    "Spring Boot.SpringbootskillApplication.executor": "Run",
+    "Spring Boot.VirtualThreadsDemoApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/84837/antigravity-code/java-demo",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "clickhouse"
+    ]
+  }
+}]]></component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\84837\antigravity-code\java-demo\rfc-api\src\main\resources" />
+      <recent name="C:\Users\84837\antigravity-code\java-demo\rfc-api\src\lib" />
+      <recent name="C:\Users\84837\antigravity-code\java-demo\rfc-demo\lib" />
+      <recent name="C:\Users\84837\antigravity-code\java-demo\rfc-demo\src\main\java\org\zxg\simple" />
+      <recent name="C:\Users\84837\antigravity-code\java-demo\rfc-demo\src\main\java\org\zxg" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\84837\antigravity-code\java-demo\rfc-api" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.sap.utils" />
+      <recent name="com.sap.service.impl" />
+      <recent name="com.sap.model" />
+      <recent name="org.zxg.virtualthreadsdemo" />
+      <recent name="org.zxg.annogzip" />
+    </key>
+  </component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="MicronautRunConfigurationType" />
+        <option value="SpringBootApplicationConfigurationType" />
+      </set>
+    </option>
+    <option name="configurationStatuses">
+      <map>
+        <entry key="SpringBootApplicationConfigurationType">
+          <value>
+            <map>
+              <entry key="AnnoGzipApplication" value="STOPPED" />
+              <entry key="DemoGApplication" value="STOPPED" />
+              <entry key="JdbcStreamApplication" value="STOPPED" />
+              <entry key="RfcApiApplication" value="FAILED" />
+              <entry key="RfcApiApplication (1)" value="STOPPED" />
+              <entry key="RuoYiApplication" value="STOPPED" />
+              <entry key="SpringbootskillApplication" value="STOPPED" />
+              <entry key="VirtualThreadsDemoApplication" value="FAILED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="Application.Test">
+    <configuration name="HutoolGzipPost" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.zxg.annogzip.HutoolGzipPost" />
+      <module name="anno-gzip" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.zxg.annogzip.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SapRfcCallDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.zxg.SapRfcCallDemo" />
+      <module name="rfc-demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.zxg.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SapRfcCallExampleZ_MM_MAT_POST" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.zxg.SapRfcCallExampleZ_MM_MAT_POST" />
+      <module name="rfc-demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.zxg.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Test" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.sap.scanisoip.Test" />
+      <module name="scan-iso-ip" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.sap.scanisoip.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="org.zxg.simple.SapRfcCallDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.zxg.simple.SapRfcCallDemo" />
+      <module name="rfc-demo" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.zxg.simple.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AnnoGzipApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="anno-gzip" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.zxg.annogzip.AnnoGzipApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DemoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="demo" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.demo.DemoApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DemoCliApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="demo-cli" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.zxg.democli.DemoCliApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DemoGApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="demo-g" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.zxg.demog.DemoGApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GraalvmDemo1Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="graalvm-demo1" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.zxg.graalvmdemo1.GraalvmDemo1Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GraalvmDemoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="graalvm-demo" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.zxg.graalvmdemo.GraalvmDemoApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="JdbcStreamApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="jdbc-stream" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.zxg.jdbcstream.JdbcStreamApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RfcApiApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="rfc-api" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.sap.RfcApiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RfcApiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="rfc-api" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.sap.rfcapi.RfcApiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RuoYiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="ruoyi-admin" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.ruoyi.RuoYiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ScanIpApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="scan-ip" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.zxg.scanip.ScanIpApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ScanIsoIpApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="scan-iso-ip" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.sap.scanisoip.ScanIsoIpApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ShedLockDemoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="shedLock-demo" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.zxg.shedlockdemo.ShedLockDemoApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SpringbootskillApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="springbootskill" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.zxg.springbootskill.SpringbootskillApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="VirtualThreadsDemoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="virtual-threads-demo" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.zxg.virtualthreadsdemo.VirtualThreadsDemoApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Test" />
+        <item itemvalue="Application.org.zxg.simple.SapRfcCallDemo" />
+        <item itemvalue="Application.SapRfcCallDemo" />
+        <item itemvalue="Application.SapRfcCallExampleZ_MM_MAT_POST" />
+        <item itemvalue="Application.HutoolGzipPost" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.138" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.29346.138" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2c1595c3-13af-4729-9f0f-3814a41a19ca" name="Changes" comment="" />
+      <created>1769754204329</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769754204329</updated>
+      <workItem from="1769754205465" duration="8455000" />
+      <workItem from="1769766701598" duration="150000" />
+      <workItem from="1769997467753" duration="447000" />
+      <workItem from="1769997986460" duration="14384000" />
+      <workItem from="1770021604773" duration="1521000" />
+      <workItem from="1770023370431" duration="2198000" />
+      <workItem from="1770026687847" duration="8061000" />
+      <workItem from="1770085715336" duration="3228000" />
+      <workItem from="1770106862824" duration="1328000" />
+      <workItem from="1770108219943" duration="983000" />
+      <workItem from="1771897910022" duration="4882000" />
+      <workItem from="1772075348978" duration="2314000" />
+      <workItem from="1772085473127" duration="139000" />
+      <workItem from="1772086234319" duration="143000" />
+      <workItem from="1772518051462" duration="642000" />
+      <workItem from="1773109813107" duration="5933000" />
+      <workItem from="1774232679181" duration="2322000" />
+      <workItem from="1774250653905" duration="4003000" />
+      <workItem from="1774842924336" duration="327000" />
+      <workItem from="1778661505281" duration="1576000" />
+      <workItem from="1779351522641" duration="2719000" />
+      <workItem from="1784096468330" duration="6923000" />
+      <workItem from="1784691065423" duration="546000" />
+      <workItem from="1784695185768" duration="4978000" />
+      <workItem from="1784705971029" duration="1643000" />
+      <workItem from="1784708257579" duration="4725000" />
+      <workItem from="1784713099385" duration="313000" />
+      <workItem from="1789626536049" duration="3324000" />
+    </task>
+    <task id="LOCAL-00001" summary="shedlock  手动调用">
+      <option name="closed" value="true" />
+      <created>1770001692389</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1770001692389</updated>
+    </task>
+    <task id="LOCAL-00002" summary="shedlock">
+      <option name="closed" value="true" />
+      <created>1770013111235</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1770013111235</updated>
+    </task>
+    <task id="LOCAL-00003" summary="graalvm demo">
+      <option name="closed" value="true" />
+      <created>1770086012755</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1770086012755</updated>
+    </task>
+    <task id="LOCAL-00004" summary="graalvm demo">
+      <option name="closed" value="true" />
+      <created>1770086186908</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1770086186908</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Add merge=ours strategy for application.yml">
+      <option name="closed" value="true" />
+      <created>1770086638836</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1770086638836</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Add merge=ours strategy for application.yml">
+      <option name="closed" value="true" />
+      <created>1770086750524</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1770086750524</updated>
+    </task>
+    <task id="LOCAL-00007" summary="test  merge">
+      <option name="closed" value="true" />
+      <created>1770086792184</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1770086792184</updated>
+    </task>
+    <task id="LOCAL-00008" summary="test  merge">
+      <option name="closed" value="true" />
+      <created>1770086902456</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1770086902456</updated>
+    </task>
+    <task id="LOCAL-00009" summary="test  merge">
+      <option name="closed" value="true" />
+      <created>1770087035320</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1770087035320</updated>
+    </task>
+    <task id="LOCAL-00010" summary="test  merge">
+      <option name="closed" value="true" />
+      <created>1770087119822</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1770087119822</updated>
+    </task>
+    <task id="LOCAL-00011" summary="test  merge">
+      <option name="closed" value="true" />
+      <created>1770087221299</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1770087221299</updated>
+    </task>
+    <task id="LOCAL-00012" summary="test  merge4">
+      <option name="closed" value="true" />
+      <created>1770087314862</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1770087314862</updated>
+    </task>
+    <task id="LOCAL-00013" summary="Revert &quot;test  merge&quot;&#10;&#10;This reverts commit c1a0a506">
+      <option name="closed" value="true" />
+      <created>1770087360742</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1770087360742</updated>
+    </task>
+    <task id="LOCAL-00014" summary="properties &gt;  yml">
+      <option name="closed" value="true" />
+      <created>1770087426787</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1770087426787</updated>
+    </task>
+    <task id="LOCAL-00015" summary="properties &gt;  yml">
+      <option name="closed" value="true" />
+      <created>1770087466690</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1770087466690</updated>
+    </task>
+    <option name="localTasksCounter" value="16" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="main" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="shedlock  手动调用" />
+    <MESSAGE value="shedlock" />
+    <MESSAGE value="graalvm demo" />
+    <MESSAGE value="Add merge=ours strategy for application.yml" />
+    <MESSAGE value="test  merge" />
+    <MESSAGE value="test  merge4" />
+    <MESSAGE value="Revert &quot;test  merge&quot;&#10;&#10;This reverts commit c1a0a506" />
+    <MESSAGE value="properties &gt;  yml" />
+    <option name="LAST_COMMIT_MESSAGE" value="properties &gt;  yml" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/shedLock-demo/src/main/java/org/zxg/shedlockdemo/job/ManualTaskService.java</url>
+          <line>35</line>
+          <option name="timeStamp" value="5" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/shedLock-demo/src/test/java/org/zxg/shedlockdemo/JdbcManualDemo.java</url>
+          <line>28</line>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/shedLock-demo/src/test/java/org/zxg/shedlockdemo/JdbcManualDemo.java</url>
+          <line>43</line>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/rfc-api/src/main/java/com/sap/api/Api.java</url>
+          <line>22</line>
+          <option name="timeStamp" value="10" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/rfc-api/src/main/java/com/sap/api/Api.java</url>
+          <line>17</line>
+          <option name="timeStamp" value="14" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-method">
+          <url>file://$PROJECT_DIR$/rfc-api/src/main/java/com/sap/service/SapService.java</url>
+          <line>3</line>
+          <properties class="com.sap.service.SapService">
+            <option name="EMULATED" value="true" />
+            <option name="WATCH_EXIT" value="false" />
+          </properties>
+          <option name="timeStamp" value="8" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

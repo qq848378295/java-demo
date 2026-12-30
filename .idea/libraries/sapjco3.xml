@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="sapjco3">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/rfc-demo/lib/sapjco3.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

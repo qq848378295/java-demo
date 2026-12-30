@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="scan-iso-ip" />
+        <module name="rfc-api" />
+        <module name="springbootskill" />
+        <module name="jdbc-stream" />
+        <module name="anno-gzip" />
+        <module name="demo-g" />
+        <module name="rfc-demo" />
+      </profile>
+      <profile name="Annotation profile for virtual-threads-demo" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="D:/tools/apache-maven-3.8.6/repository/org/projectlombok/lombok/1.18.42/lombok-1.18.42.jar" />
+        </processorPath>
+        <module name="shedLock-demo" />
+        <module name="virtual-threads-demo" />
+        <module name="graalvm-demo" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="demo" target="25" />
+      <module name="demo-cli" target="1.5" />
+      <module name="graalvm-demo1" target="25" />
+      <module name="ruoyi-admin" target="1.8" />
+      <module name="ruoyi-framework" target="1.8" />
+      <module name="ruoyi-system-mp" target="1.8" />
+      <module name="scan-ip" target="25" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="anno-gzip" options="-parameters" />
+      <module name="demo" options="-parameters" />
+      <module name="demo-cli" options="" />
+      <module name="demo-g" options="-parameters" />
+      <module name="graalvm-demo" options="-parameters" />
+      <module name="graalvm-demo1" options="-parameters" />
+      <module name="jdbc-stream" options="-parameters" />
+      <module name="rfc-api" options="-parameters" />
+      <module name="scan-ip" options="-parameters" />
+      <module name="scan-iso-ip" options="-parameters" />
+      <module name="shedLock-demo" options="-parameters" />
+      <module name="springbootskill" options="-parameters" />
+      <module name="virtual-threads-demo" options="-parameters" />
+    </option>
+  </component>
+</project>

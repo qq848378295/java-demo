@@ -101,7 +101,7 @@ public class TaskAddByContinentWorldCode {
             }
 
             System.out.println(resourceIdList);
-            if (Set.of("BJ", "ZW", "RU", "RW", "KG", "CU", "PS").contains(country)) {
+            if (Set.of("BJ", "ZW", "RU", "RW", "KG", "CU", "PS","TZ","HN","IQ","MV").contains(country)) {
                 continue;
             }
             JSONObject json = AdminUtil.addTask(country, proxySession, resourceIdList);

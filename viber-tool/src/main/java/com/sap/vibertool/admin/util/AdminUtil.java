@@ -6,7 +6,7 @@ import cn.hutool.http.HttpUtil;
 import com.alibaba.fastjson2.JSON;
 import com.alibaba.fastjson2.JSONArray;
 import com.alibaba.fastjson2.JSONObject;
-
+import com.sap.vibertool.admin.constant.ResourceConstant;
 import com.sap.vibertool.admin.model.CountryModel;
 import com.sap.vibertool.admin.model.ResourceModel;
 import com.sap.vibertool.admin.model.TaskModel;
@@ -270,6 +270,62 @@ public class AdminUtil {
     }
 
     private static final String ENVIRONMENT_ID = "7d588ce83d3fe424252abfac790bc8e0";
+
+
+
+    public static JSONObject addTaskHero(String country, String proxySession, List<String> resourceIdList) {
+        String url = "https://www.viber.mom/api/register-tasks/batch";
+        List<CountryModel> countrys = RedisUtil.getCountrys();
+        System.out.println("country:::" + country);
+        System.out.println(countrys);
+        CountryModel countryModel = null;
+        try {
+            countryModel = countrys.stream().filter(e -> Objects.equals(e.getCode(), country)).findFirst().get();
+        } catch (Exception e) {
+            log.info("未知国家:" + country);
+        }
+        StringJoiner sj = new StringJoiner(",");
+        countryModel.getLanguageCodes().forEach(sj::add);
+
+        JSONObject body = new JSONObject();
+        body.put("taskCount", 100);
+        body.put("threadCount", 1);
+        body.put("environmentId", ENVIRONMENT_ID);
+        body.put("integrityEnabled", true);
+        body.put("country", country);
+        body.put("mncList", "");
+        body.put("language", sj.toString());
+
+
+        body.put("platform", "ANDROID");
+        body.put("maxPriceUsd", 0);
+        body.put("proxyCountry", "");
+        body.put("startImmediately", true);
+        body.put("proxySession", proxySession);// 获取当前任务中最多的
+        body.put("resourceParams", new JSONObject());
+        body.put("resourceId", resourceIdList);
+
+        if (AddTaskRule.countryParam.containsKey(country)) {
+
+            JSONObject jsonObject = AddTaskRule.countryParam.get(country);
+            jsonObject.keySet().forEach(key -> {
+                body.put(key, jsonObject.get(key));
+            });
+        }
+
+
+        String c_sms = country+"-"+ResourceConstant.HERO_SMS;
+        if (AddTaskRule.countryParam.containsKey(c_sms)) {
+            JSONObject jsonObject = AddTaskRule.countryParam.get(c_sms);
+            jsonObject.keySet().forEach(key -> {
+                body.put(key, jsonObject.get(key));
+            });
+        }
+
+
+
+        return AdminUtil.requestPost(url, body);
+    }
 
 
     public static JSONObject addTask(String country, String proxySession, List<String> resourceIdList) {

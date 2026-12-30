@@ -39,6 +39,7 @@ public class TaskAddByContinentHero {
                 "BD\n" +
                 "RO\n" +
                 "BA\n" +
+                "EE\n" +
                 "MN\n" +
                 "MY\n" +
                 "CO\n" +
@@ -86,14 +87,15 @@ public class TaskAddByContinentHero {
                 List<String> blackList = resourceIdBlackMap.get(country);
                 for (String blackResouceId : blackList) {
                     resourceIdList.remove(blackResouceId);
-                }
+                }//ff1ad6a6fc7d44b9
                 System.out.println(country + "匹配到黑名单" + resourceIdList + "\t" + blackList);
             }
             if (resourceIdList.isEmpty()) {
+                System.out.println("不创建任务:"+country +"\t"+resourceIdList);
                 continue;
             }
             System.out.println(resourceIdList);
-            JSONObject json = AdminUtil.addTask(country, proxySession, resourceIdList);
+            JSONObject json = AdminUtil.addTaskHero(country, proxySession, resourceIdList);
             addTask += resourceIdList.size();
             log.info(country + "创建任务:" + json + "\t休眠30s");
 

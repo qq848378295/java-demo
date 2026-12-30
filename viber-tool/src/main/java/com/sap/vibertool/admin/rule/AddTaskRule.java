@@ -1,6 +1,7 @@
 package com.sap.vibertool.admin.rule;
 
 import com.alibaba.fastjson2.JSONObject;
+import com.sap.vibertool.admin.constant.ResourceConstant;
 
 import java.util.HashMap;
 import java.util.Map;
@@ -32,5 +33,10 @@ public class AddTaskRule {
 //                .fluentPut("mncList", "2,3")
 //                .fluentPut("language", "EN")
 //        );
+
+            countryParam.put("US-"+ResourceConstant.HERO_SMS, new JSONObject()
+                             .fluentPut("proxyCountry", "BR,US,MM,HK")
+                            );
+
     }
 }
